@@ -1,0 +1,6 @@
+{
+  "name": "RoutePulse Transit Tracker",
+  "description": "Live bus tracking and electronic ticketing seat occupancy viewer with pin-to-pin corridor deep-linking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
